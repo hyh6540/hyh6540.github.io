@@ -54,6 +54,7 @@ If you have any questions about my research, or if you are interested in potenti
 
 
 # ⭐ News
+- 2026.12: One paper (µCeiver-Fi) was accepted by IEEE TMC.
 - 2026.10: One paper was accepted by IEEE TMC.
 - 2026.09: One paper was accepted by IEEE TPAMI and one paper was accepted by IEEE Communications Surveys & Tutorials.
 - 2026.08: DeepStream and PrivISAC were accepted by IEEE TMC. Two papers were accepted at IEEE GLOBECOM.
@@ -64,6 +65,7 @@ If you have any questions about my research, or if you are interested in potenti
 
 # 📝 Publications (Selected)  \* co-first author &nbsp;&nbsp; # corresponding author
 ## Journal
+1. <span class="pub-tag">[IEEE TMC'26]</span> **Y. He**, X. Li, and J. Luo, “[Commodity Multi-Link Wi-Fi Sensing for Fine-Grained 3D Human Pose Estimation](),” *IEEE Trans. Mobile Comput.*, early access, 2026. [[PDF]](https://www.researchgate.net/publication/418798969_Commodity_Multi-Link_Wi-Fi_Sensing_for_Fine-Grained_3D_Human_Pose_Estimation)
 1. <span class="pub-tag">[IEEE TMC'26]</span> Z. Ye, **Y. He#**, G. Yu, and P. Loskot#, “[Edge-Assisted Multimodal UAV Localization with Resource-Efficient Compression and Robust Fusion](https://ieeexplore.ieee.org/document/11733936),” *IEEE Trans. Mobile Comput.*, early access, doi: 10.1109/TMC.2026.3742778, 2026. [[PDF]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11733936)
 1. <span class="pub-tag">[IEEE TPAMI'26]</span> X. Li, J. Hu, **Y. He**, H. Wang, J. Gan, and J. Luo, “[Cross-Domain Multi-Person Human Activity Recognition via Near-Field Wi-Fi Sensing](https://ieeexplore.ieee.org/document/11673827),” *IEEE Trans. Pattern Anal. Mach. Intell.*, early access, doi: 10.1109/TPAMI.2026.3729614, 2026. [[PDF]](https://arxiv.org/pdf/2510.17816)
 1. <span class="pub-tag">[IEEE COMST'26]</span> H. Wang, X. Li, **Y. He**, J. Hu, M. Xu, Z. Chen, F. Xiao, and J. Luo, “[Path to Diversity: A Primer on ISAC-izing Commodity Wi-Fi for Practical Deployments](https://ieeexplore.ieee.org/document/11643414),” *IEEE Commun. Surveys Tuts.*, vol. 28, pp. 6949-6982, 2026. [[PDF]](https://arxiv.org/pdf/2601.12980)
